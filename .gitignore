@@ -1,0 +1,5 @@
+node_modules/
+electron/app/
+electron/dist/
+android-app/www/
+android-app/android/
